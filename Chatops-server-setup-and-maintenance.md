@@ -215,7 +215,7 @@ Create an ubuntu user named `hubot` and install node v0.12.7 using nvm.
 * Location: `/home/hubot/<botname>`
 * Maintained source: Wherever you have your hubot source checked in
 * Exposed port: 8080
-* Start/stop/restart: `supervisorctl <start/stop/restart> codemancers-hubot`
+* Start/stop/restart: `supervisorctl <start/stop/restart> <botname>`
 
 #### Managing with supervisor:
 
